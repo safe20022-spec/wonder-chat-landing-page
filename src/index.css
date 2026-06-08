@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+*{
+  scroll-behavior: smooth;
+}
+
+.purple-glow {
+  background: radial-gradient(circle at center, rgba(147, 51, 234, 0.15) 0%, rgba(0,0,0,0) 70%);
+}
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  will-change: transform, opacity;
+}
+html {
+  scrollbar-width: auto;
+  scrollbar-color: #4f46e5 #070514; 
+}
+
+
+html::-webkit-scrollbar {
+  width: 10px;
+  height: 10px; 
+}
+
+html::-webkit-scrollbar-track {
+  background: #070514; 
+}
+
+html::-webkit-scrollbar-thumb {
+  background: #4f46e5;
+  border-radius: 9999px;
+  border: 2px solid #070514; 
+}
+
+html::-webkit-scrollbar-thumb:hover {
+  background: #6366f1; 
+}
